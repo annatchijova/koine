@@ -1,6 +1,6 @@
 # koine — demo video script (~4 minutes)
 
-Target: All Things Agentic Hackathon submission video. The four things the
+Target: All Things Agentic project-sprint delivery video. The four things the
 brief asks the video to prove — problem, value proposition, live application
 demo, and proof the backend runs on Google Cloud — are each mapped to a
 segment below. Spoken lines are in English (the judging language); stage

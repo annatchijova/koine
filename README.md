@@ -302,7 +302,7 @@ open a PR that edits `docs/i18n-demo/guide.md` to see the comment appear.
 
 ## Status
 
-Built during the All Things Agentic Hackathon submission period. Deterministic
+Built during the All Things Agentic project-sprint delivery period. Deterministic
 core complete and tested. ADK fleet wiring is done end-to-end
 (`koine/agents/orchestrator.py`: watcher-selected blocks → translator →
 reviewer → mechanical submit, with model calls injectable so the cycle is

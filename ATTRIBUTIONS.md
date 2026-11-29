@@ -1,7 +1,7 @@
 # Attributions
 
 Pre-existing code incorporated: **none**. All code in this repository was
-written during the All Things Agentic Hackathon submission period
+written during the All Things Agentic project-sprint delivery period
 (August 3–31, 2026).
 
 Design lineage (ideas, not code): the deterministic-core / hash-chain /
