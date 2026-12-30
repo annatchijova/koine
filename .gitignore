@@ -10,3 +10,4 @@ __pycache__/
 # designed to travel in git, and this store backs the dogfooding workflow.
 !docs/i18n-demo/.koine/
 docs/i18n-demo/.koine/*.lock
+build/
